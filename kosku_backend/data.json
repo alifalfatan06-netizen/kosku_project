@@ -289,6 +289,12 @@
       "nama": "Ekonomi 5",
       "ukuran": "4x5 m",
       "deskripsi": "Kasur, lemari kecil"
+    },
+    {
+      "id": 21,
+      "nama": "Delux",
+      "ukuran": "3x4",
+      "deskripsi": "Ac,Waterhiter"
     }
   ],
   "fasilitas": [
